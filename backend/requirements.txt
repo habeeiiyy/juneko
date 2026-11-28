@@ -1,7 +1,11 @@
+
 Django>=6.1,<6.2
 djangorestframework
-rest_framework_simplejwt
+djangorestframework-simplejwt
 psycopg2-binary
 dj-database-url
 whitenoise
 corsheaders
+gunicorn
+cloudinary>=1.39.0
+django-cloudinary-storage>=0.3.0
