@@ -84,7 +84,7 @@ DATABASES = {
     "default": dj_database_url.config(
         default=os.getenv(
             "DATABASE_URL",
-            "sqlite://" + str(BASE_DIR / "db.sqlite3")
+            "postgres://juneko:StrongPassword123@localhost:5432/juneko"
         ),
         conn_max_age=600,
     )
