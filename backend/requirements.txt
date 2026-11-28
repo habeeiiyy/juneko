@@ -1,0 +1,7 @@
+Django>=6.1,<6.2
+djangorestframework
+rest_framework_simplejwt
+psycopg2-binary
+dj-database-url
+whitenoise
+corsheaders
