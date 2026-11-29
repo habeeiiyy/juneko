@@ -1,10 +1,10 @@
-Django>=6.1,<6.2
+Django>=5.0,<6.0
 # REST framework
 djangorestframework==3.15.1
 # JWT auth
 djangorestframework-simplejwt==5.3.1
 # PostgreSQL driver
-psycopg2-binary==2.9.9
+psycopg[binary]>=3.2,<4
 # DB URL helper
 dj-database-url==3.1.2
 # Static file serving
