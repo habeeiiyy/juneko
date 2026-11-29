@@ -15,3 +15,4 @@ class MemorySerializer(serializers.ModelSerializer):
         model = Memory
         fields = ['id', 'title', 'event_date', 'description', 'location', 'created_at', 'updated_at', 'creator', 'creator_detail', 'space', 'photos']
         read_only_fields = ['creator', 'space']
+
